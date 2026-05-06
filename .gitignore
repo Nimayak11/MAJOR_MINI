@@ -2,6 +2,7 @@
 .venv/
 venv/
 env/
+ENV/
 
 # Python
 __pycache__/
@@ -24,6 +25,7 @@ wheels/
 *.egg-info/
 .installed.cfg
 *.egg
+MANIFEST
 
 # IDE
 .vscode/
@@ -35,10 +37,74 @@ wheels/
 # OS
 .DS_Store
 Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 
-# Project specific
-outputs/
+# Project specific - Large data files
+archive/
+data/
 embeddings/
-models/*.pkl
-models/*.pt
-models/*.pth
+checkpoints/
+!checkpoints/pos_aware/
+models/
+outputs/
+results*/
+results_research/
+
+# Audio files
+*.wav
+*.mp3
+*.flac
+*.aac
+*.ogg
+*.m4a
+*.zip
+*.tar.gz
+*.tgz
+
+# Log files
+*.log
+logs/
+*.out
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+*.cache
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyTorch/TensorFlow
+*.pt
+*.pth
+*.h5
+*.pb
+*.ckpt
+*.pkl
+*.pickle
+
+# ML model files
+saved_models/
+model_checkpoints/
+
+# TextGrid files (Praat)
+*.TextGrid
+
+# Lab files
+*.lab
+
+# CSV files (if they contain processed data)
+data/*.csv
+results/*.csv
+
+# Keep these if needed for reproducibility
+!requirements.txt
+!setup.py
+!pyproject.toml
+!environment.yml
