@@ -52,7 +52,7 @@ checkpoints/
 !checkpoints/pos_aware/
 models/
 outputs/
-results*/
+!results*/
 results_research/
 
 # Audio files

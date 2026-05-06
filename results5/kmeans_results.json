@@ -1,0 +1,12 @@
+{
+  "Raw XLSR": {
+    "purity": 0.0512,
+    "ari": 0.009,
+    "n_clusters": 50
+  },
+  "Projected": {
+    "purity": 0.1431,
+    "ari": 0.1017,
+    "n_clusters": 50
+  }
+}
