@@ -50,18 +50,3 @@ The project uses speech data from:
 
 IPA transcriptions are generated using epitran for phonological analysis.
 
-## Citation
-
-If you use this code, please cite:
-
-```
-@misc{crosslingual-phonetic-embeddings,
-  title={Cross-Lingual Phonetic Embeddings for Hindi and Urdu},
-  author={Your Name},
-  year={2024}
-}
-```
-
-## License
-
-MIT License
